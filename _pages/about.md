@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor in the College of Computer Science at National University of Defense Technology (NUDT). I teach CS-related courses and conduct research in the field, striving not to be swept away by the fast-paced tech revolution. I have broad research interests in software systems. To be more specific, my goal is to build reliable and efficient software systems by combining traditional methods and intelligent approaches. 
+I am an Associate Professor in the College of Computer Science at National University of Defense Technology (NUDT). I teach CS-related courses and conduct research in the field, striving not to be swept away by the fast-paced tech revolution. I have broad research interests in software systems. To be more specific, my goal is to build reliable and efficient software systems by combining traditional methods and intelligent approaches. 
 
 Research Interests
 ======
@@ -23,7 +23,9 @@ Research Interests
 
 Academic Career
 ======
-* **Assistant Professor, College of Computer Science, NUDT, 2023-Now**   
+* **Associate Professor, College of Computer Science, NUDT, 2026-Now**   
+
+* **Assistant Professor, College of Computer Science, NUDT, 2023-2026**   
 
 * **Ph.D., College of Computer Science, NUDT, 2017-2023**   
 Advisor: [Xiangke Liao](https://www.researchgate.net/profile/Xiang-Ke-Liao) and [Shanshan Li](https://leopard-lab.github.io/)
@@ -36,6 +38,8 @@ Advisor: [Tianyin Xu](https://tianyin.github.io/)
 
 News
 ======
+* Invited to serve as PC members of ISSTA 2027. Hope to see you in Singapore!
+
 * We won the [first prize](/files/OS26.pdf) in the Operating System Design Contest of the China College Students System Ability Competition. Congrats to Jiaxiang, Kai and Gang.   
 
 * One paper gets accepted by ASE 2026.
@@ -43,6 +47,3 @@ News
 * One paper gets accepted by ACM TODAES. Congrats to Lingxiao!
 
 * Honored to be selected as a member of [Huang Danian Teaching Team](http://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202509/t20250905_1411955.html) (Faculty Team of Computer Science and Technology in NUDT).   
-* Two papers get accepted by FSE 2025. Congrats to Haoran and Xingpei!
-
-* Our works on LLM Obfuscation benchmark and DBMS differential testing won **<font color="red">2 ACM SIGSOFT Distinguished Paper Award</font>** on ICSE 2025.
