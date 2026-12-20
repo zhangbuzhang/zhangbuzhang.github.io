@@ -6,6 +6,18 @@ author_profile: true
 
 (* = co-first, # = corresponding)
 
+2027
+======
+[Guarding the Exposure Window: Runtime Exploit Detection with Synthesized eBPF Monitors](/404/)   
+**ICSE 2027**   
+Shengbin Xu, Tianze Zhang, Zhipeng Xue, Zhouyang Jia, Teng Wang, **Yuanliang Zhang**, Mingyang Geng, Shanshan Li    
+[Paper](/404/) | [Code](https://anonymous.4open.science/r/ICSE27-425) | [Slides](/404/)    
+
+[TraceGuard: Secure Code Generation in LRMs Through Reasoning-Time Intervention](/404/)    
+**ICSE 2027**    
+Yifan Xie, Zhipeng Xue, Shengbin Xu, Zhouyang Jia, Deze Wang, **Yuanliang Zhang**, Yuchen Xie, Xiaodong Liu, Shanshan Li   
+[Paper](/404/) | [Code](https://anonymous.4open.science/r/ICSE-2027-8E85/) | [Slides](/404/)   
+
 2026
 ======
 [CTForge: Automatically Generating Test Suites for Software Configuration](/papers/ASE26.pdf)   

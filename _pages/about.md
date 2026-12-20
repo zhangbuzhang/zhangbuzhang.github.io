@@ -38,6 +38,8 @@ Advisor: [Tianyin Xu](https://tianyin.github.io/)
 
 News
 ======
+* Two papers get accepted by ICSE 2027.
+
 * Invited to serve as PC members of ISSTA 2027. Hope to see you in Singapore!
 
 * We won the [first prize](/files/OS26.pdf) in the Operating System Design Contest of the China College Students System Ability Competition. Congrats to Jiaxiang, Kai and Gang.   
