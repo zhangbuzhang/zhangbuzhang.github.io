@@ -1,6 +1,8 @@
 ---
 title: "Cat"
 permalink: /cat/
+lang: en
+lang_alt: /zh/cat/
 author_profile: true
 ---
 

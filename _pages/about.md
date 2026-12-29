@@ -1,6 +1,9 @@
 ---
 permalink: /
 title: "WHO I AM"
+lang: en
+lang_alt: /zh/
+classes: home
 author_profile: true
 redirect_from: 
   - /about/
@@ -35,6 +38,17 @@ Advisor: [Xiangke Liao](https://www.researchgate.net/profile/Xiang-Ke-Liao) and 
 Advisor: [Tianyin Xu](https://tianyin.github.io/)
 
 * **Bachelor, College of Computer Science, NUDT, 2013-2017**   
+
+
+Awards & Honors
+======
+
+* **NUDT Young Elite Talent**, 2026
+* **Young Elite Scientists Sponsorship Program**, China Institute of Electronics (CIE), 2026
+* **National Huang Danian Teaching Team Member**, 2025
+* **ACM SIGSOFT Distinguished Paper Awards (2)**, ICSE 2025
+* **Distinguished Paper Award**, APSEC 2024
+* **Distinguished Paper Honorable Mention**, ICPC 2021
 
 
 News

@@ -1,6 +1,8 @@
 ---
 title: "OS'24 (Fall)"
 permalink: /OS24_fall/
+lang: en
+lang_alt: /zh/OS24_fall/
 author_profile: true
 ---
 

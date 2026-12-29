@@ -1,6 +1,8 @@
 ---
 title: "Games"
 permalink: /bgames/
+lang: en
+lang_alt: /zh/bgames/
 author_profile: true
 ---
 

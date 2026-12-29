@@ -1,6 +1,8 @@
 ---
 title: "Services"
 permalink: /services/
+lang: en
+lang_alt: /zh/services/
 author_profile: true
 ---
 

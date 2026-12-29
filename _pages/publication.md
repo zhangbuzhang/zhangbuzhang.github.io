@@ -1,6 +1,8 @@
 ---
 title: "Publications"
 permalink: /publications/
+lang: en
+lang_alt: /zh/publications/
 author_profile: true
 ---
 

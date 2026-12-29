@@ -6,19 +6,27 @@
 
 main:
   - title: "Publications"
+    title_zh: "论文发表"
     url: /publications/
+    url_zh: /zh/publications/
 
   # - title: "Talks"
   #   url: /talks/    
 
   - title: "Teaching"
-    url: /teaching/    
+    title_zh: "教学工作"
+    url: /teaching/
+    url_zh: /zh/teaching/
 
   - title: "Students"
-    url: /students/   
+    title_zh: "学生培养"
+    url: /students/
+    url_zh: /zh/students/
     
   - title: "Services"
-    url: /services/   
+    title_zh: "学术服务"
+    url: /services/
+    url_zh: /zh/services/
     
   # - title: "Portfolio"
   #   url: /portfolio/
@@ -30,4 +38,6 @@ main:
   #   url: /cv/
     
   - title: "Misc"
+    title_zh: "生活点滴"
     url: /misc/
+    url_zh: /zh/misc/

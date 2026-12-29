@@ -1,6 +1,8 @@
 ---
 title: "Students"
 permalink: /students/
+lang: en
+lang_alt: /zh/students/
 author_profile: true
 ---
 

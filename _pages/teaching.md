@@ -1,6 +1,8 @@
 ---
 title: "Courses"
 permalink: /teaching/
+lang: en
+lang_alt: /zh/teaching/
 author_profile: true
 ---
 
@@ -26,22 +28,22 @@ I serve as a coach/advisor for some competitions. The following are the national
 
 2026:
 
-* 中国研究生创“芯”大赛EDA精英挑战赛全国二等奖，“泛联新安”企业特别奖
-* 🏆ICPC亚洲区域赛(南京站)金奖
-* 🏆全国大学生计算机系统能力大赛操作系统功能赛道全国一等奖(优秀指导教师)
-* 🏆蓝桥杯国赛一等奖\*2
-* 🏆天梯赛全国个人一等奖\*5
+* National Second Prize and the "Fanlian Xin'an" Corporate Special Award, EDA Elite Challenge of the China Graduate Chip Design Competition
+* 🏆Gold Medal, ICPC Asia Regional Contest (Nanjing Site)
+* 🏆National First Prize, Operating System Function Track, China College Student Computer System Ability Competition (Outstanding Advisor)
+* 🏆National First Prize\*2, Lanqiao Cup National Competition
+* 🏆National First Prize (Individual)\*5, Group Programming Ladder Tournament
 
 2025: 
 
-* 🏆ICPC亚洲区域赛(沈阳站)金奖\*2
-* 🏆蓝桥杯国赛一等奖[(优秀指导教师)](/files/蓝桥杯2025.jpg)
-* 🏆天梯赛全国个人一等奖\*2
-* [CSP认证全国高校第三](https://www.cspro.org/cms/show.action?code=publish_4028807662f1ccee0162f55d6abc0037&siteid=100000&newsid=fceb1db8528b496cafb5c2e77e27508a&channelid=0000000109)
-* 全国大学生软件创新大赛软件系统安全赛华南赛区一等奖
+* 🏆Gold Medal\*2, ICPC Asia Regional Contest (Shenyang Site)
+* 🏆National First Prize, Lanqiao Cup National Competition ([Outstanding Advisor](/files/蓝桥杯2025.jpg))
+* 🏆National First Prize (Individual)\*2, Group Programming Ladder Tournament
+* [Third Place among Universities Nationwide, CSP Certification](https://www.cspro.org/cms/show.action?code=publish_4028807662f1ccee0162f55d6abc0037&siteid=100000&newsid=fceb1db8528b496cafb5c2e77e27508a&channelid=0000000109)
+* First Prize (South China Regional), Software System Security Track, National College Student Software Innovation Competition
 
 2024: 
 
-* 🏆天梯赛全国个人一等奖
-* [ICPC世界总决赛24名](/files/ICPC世界总决赛.jpg)
-* 全国大学生计算机系统能力大赛操作系统功能赛道三等奖(优秀指导教师)
+* 🏆National First Prize (Individual), Group Programming Ladder Tournament
+* [24th Place, ICPC World Finals](/files/ICPC世界总决赛.jpg)
+* Third Prize, Operating System Function Track, China College Student Computer System Ability Competition (Outstanding Advisor)

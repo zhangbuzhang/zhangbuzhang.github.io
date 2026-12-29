@@ -1,6 +1,8 @@
 ---
 title: "Misc"
 permalink: /misc/
+lang: en
+lang_alt: /zh/misc/
 author_profile: true
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "Introduction to Programming'24 (Fall)"
 permalink: /PIntro24_fall/
+lang: en
+lang_alt: /zh/PIntro24_fall/
 author_profile: true
 ---
 
