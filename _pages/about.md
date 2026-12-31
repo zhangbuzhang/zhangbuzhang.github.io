@@ -1,6 +1,5 @@
 ---
 permalink: /
-title: "WHO I AM"
 lang: en
 lang_alt: /zh/
 classes: home

@@ -10,8 +10,6 @@ site_title: "张元良的主页"
 
 （* = 共同第一作者，# = 通讯作者）
 
-2027
-======
 [Guarding the Exposure Window: Runtime Exploit Detection with Synthesized eBPF Monitors](/zh/404/)   
 **ICSE 2027**   
 Shengbin Xu, Tianze Zhang, Zhipeng Xue, Zhouyang Jia, Teng Wang, **Yuanliang Zhang**, Mingyang Geng, Shanshan Li    
@@ -22,8 +20,6 @@ Shengbin Xu, Tianze Zhang, Zhipeng Xue, Zhouyang Jia, Teng Wang, **Yuanliang Zha
 Yifan Xie, Zhipeng Xue, Shengbin Xu, Zhouyang Jia, Deze Wang, **Yuanliang Zhang**, Yuchen Xie, Xiaodong Liu, Shanshan Li   
 [论文](/zh/404/) | [代码](https://anonymous.4open.science/r/ICSE-2027-8E85/) | [幻灯片](/zh/404/)   
 
-2026
-======
 [CTForge: Automatically Generating Test Suites for Software Configuration](/papers/ASE26.pdf)   
 **ASE 2026**   
 **Yuanliang Zhang**, Zhizheng Zheng, Shanshan Li, Zhouyang Jia, Chaopeng Luo, Liqian Chen, Zhenbang Chen, Ji Wang, Xiangke Liao      
@@ -40,8 +36,6 @@ Xudong Wang, Jing Xie, Lin Peng, **Yuanliang Zhang**, Chun Huang
 Linxiao Bai, Zhijie Jiang, **Yuanliang Zhang\#**, Haoran Liu, Xiangbing Huang, Wang Li, Bin Lin    
 [论文](https://dl.acm.org/doi/10.1145/3800950)   
 
-2025
-======
 
 [Error Delayed is Not Error Handled: Understanding and Fixing Propagated Error-Handling Bugs](/papers/FSE25_Error.pdf)   
 **FSE 2025**   
@@ -80,8 +74,6 @@ Haochen He, Shanshan Li, Zhouyang jia, Yiheng Yao, **Yuanliang Zhang**, Ji Wang,
 Xin Chen, Zhijie Jiang, Yong Guo, Zhouyang Jia, Si Zheng, **Yuanliang Zhang**, Shanshan Li   
 [论文](/papers/MetaCoder.pdf) | [代码](https://github.com/cx-hub/MetaCoder) | [幻灯片](/slides/MetaCoder.pdf)   
 
-2024
-======
 
 [Who is in Charge here? Understanding How Runtime Configuration Affects Software along with Variables&Constants](/papers/APSEC24.pdf)   
 **APSEC 2024**   
@@ -104,8 +96,6 @@ Rulin Xu, Luohui Chen, Ruyi Zhang, **Yuanliang Zhang**, Wei Xiao, Haifang Zhou, 
 Linxiao Bai, Zhijie Jiang, **Yuanliang Zhang**, Haoran Liu, Xiangbing Huang, Bin Lin   
 [论文](/papers/hpcc24.pdf)
 
-2023
-======
 
 [Towards Better Multilingual Code Search through Cross-Lingual Contrastive Learning](https://drive.google.com/file/d/1GRIzSoDYOedcqRh5y974qc4jnsGVxBAo/view)   
 **Internetware 2023**   
@@ -118,8 +108,6 @@ Xiangbing Huang, Yingwei Ma, Haifang Zhou, Zhijie Jiang, **Yuanliang Zhang**, Te
 Shulin Zhou, Zhijie Jiang, Shanshan Li, Xiaodong Liu, Zhouyang Jia, **Yuanliang Zhang**, Jun Ma, Haibo Mi   
 [论文](https://drive.google.com/file/d/1-zOdjGGBFSzkszX8dQdIOM_WZU6Eht32/view) 
 
-2022
-======
 
 [Clone-based code method usage pattern mining](https://arxiv.org/pdf/2109.13099)   
 **ICPC 2022**   
@@ -127,8 +115,6 @@ Zhipeng Xue, **Yuanliang Zhang\***, Rulin Xu
 [论文](https://arxiv.org/pdf/2109.13099)  
 
 
-2021
-======
 
 [An Evolutionary Study of Configuration Design and Implementation in Cloud Systems](https://arxiv.org/pdf/2102.07052)   
 **ICSE 2021**   

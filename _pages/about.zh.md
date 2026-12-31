@@ -1,6 +1,5 @@
 ---
 permalink: /zh/
-title: "关于我"
 lang: zh-CN
 lang_alt: /
 classes: home
